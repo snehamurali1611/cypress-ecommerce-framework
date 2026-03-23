@@ -19,16 +19,16 @@ This project contains end-to-end test automation for SauceDemo ecommerce applica
 **Framework Structure**
 cypress/
  e2e/
-  -login.cy.js
-  -product.cy.js
-  -cart.cy.js
-  -checkout.cy.js
+  login.cy.js,
+  product.cy.js,
+  cart.cy.js,
+  checkout.cy.js
 
 Pages/
- -loginPage.js
- -productPage.js
- -cartPage.js
- -checkoutPage.js
+ loginPage.js,
+ productPage.js,
+ cartPage.js,
+ checkoutPage.js
 
  **How to Run**
  -npm install
